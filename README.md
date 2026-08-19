@@ -1,3 +1,5 @@
+
+
 # ICD-10 诊断标准化RAG系统
 
 基于检索增强生成(RAG)技术的ICD-10医疗诊断内容标准化工具，支持中文医学术语的智能匹配和标准化。
@@ -90,6 +92,9 @@ python tools/build_database.py --rebuild
 
 # 验证数据库
 python tools/build_database.py --verify-only
+
+# 指定输入CSV文件
+python tools/build_database.py --input data/ICD_10v601.csv --rebuild
 ```
 
 ### 4. 启动API服务
@@ -811,4 +816,4 @@ curl -X POST http://localhost:8005/resource/reload
 
 ---
 
-**⭐ 如果这个项目对您有帮助，请给我们一个星标！** 
+**⭐ 如果这个项目对您有帮助，请给我们一个星标！**
